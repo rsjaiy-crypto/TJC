@@ -20,7 +20,6 @@
 			<a href="<?php tjc_url( 'terms' ); ?>">Terms</a>
 			<a href="<?php tjc_url( 'privacy' ); ?>">Privacy policy</a>
 			<?php if ( tjc_opt( 'analytics' ) ) : ?><button type="button" class="js-cookies">Cookie choices</button><?php endif; ?>
-			<a href="<?php tjc_url( 'journeys' ); ?>">Group trips at Jaiye Journeys</a>
 		</nav>
 		<nav aria-label="Say hello">
 			<p class="foot__title">Say hello</p>

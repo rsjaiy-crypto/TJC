@@ -110,6 +110,5 @@ get_header();
 
 <?php get_template_part( 'parts/partners', null, [ 'on' => 'on-white', 'crest' => false ] ); ?>
 
-<?php get_template_part( 'parts/group-trips' ); ?>
 
 <?php get_footer(); ?>
