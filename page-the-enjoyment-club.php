@@ -12,7 +12,7 @@ get_header();
 
 <section class="band band--flip on-sage">
 	<div class="band__pic">
-		<?php tjc_img( 'court', 'Steph in a cream shirt, sitting in a tented hotel courtyard', '60% 82%', '(min-width: 900px) 50vw, 100vw', true ); ?>
+		<?php tjc_img( 'court', 'Steph in a cream shirt, sitting in a tented hotel courtyard', '60% 62%', '(min-width: 900px) 50vw, 100vw', true ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">

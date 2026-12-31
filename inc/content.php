@@ -26,7 +26,7 @@ function tjc_needs() {
 		[ 'Flights', 'The Ticketing Desk', 'Flights, transfers and the logistics between them, found and booked for you.', 'Sort my flights', 'flights', 'lounge', 'A quiet airport lounge', '50% 60%' ],
 		[ 'A celebration', 'Private Groups and Celebrations', 'You bring the people. I’ll handle the rest. Milestone birthdays, hen weekends, weddings abroad and family reunions, from ten guests.', 'Tell me who’s coming', 'trip', 'birthday', 'Champagne being poured next to a birthday cake', '50% 40%' ],
 		[ 'Business travel', 'Corporate Travel and Events', 'Team retreats, offsites, client events and day-to-day travel, with one person who knows your team and picks up when plans change.', 'Tell me about your team', 'trip', 'car', 'A black chauffeur car on a city street', '50% 80%' ],
-		[ 'Ongoing help', 'The Enjoyment Club', 'A private membership for people with more going on than hours to run it. I look after your travel and the life around it.', 'See the membership', 'club', 'court', 'Steph sitting in a tented hotel courtyard', '60% 82%' ],
+		[ 'Ongoing help', 'The Enjoyment Club', 'A private membership for people with more going on than hours to run it. I look after your travel and the life around it.', 'See the membership', 'club', 'court', 'Steph sitting in a tented hotel courtyard', '60% 62%' ],
 	];
 }
 

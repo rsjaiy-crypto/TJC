@@ -301,7 +301,7 @@ summary { cursor: pointer; padding: 20px 0; font-size: 24px; line-height: 1.25; 
 	.top__menu { display: flex; }
 	.top__toggle, .drawer { display: none !important; }
 	.band { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.band__pic { height: auto; min-height: 620px; }
+	.band__pic { height: auto; min-height: clamp(620px, 36vw, 900px); }
 	.band--flip .band__pic { order: 2; }
 	.areas button { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
 }

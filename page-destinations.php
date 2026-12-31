@@ -58,7 +58,7 @@ get_header();
 
 <section class="band band--flip on-sage" id="bali">
 	<div class="band__pic">
-		<?php tjc_img( 'cook', 'Steph laughing at a cooking class in Bali', '50% 22%' ); ?>
+		<?php tjc_img( 'cook', 'Steph laughing at a cooking class in Bali', '50% 6%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">

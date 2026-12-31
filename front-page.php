@@ -125,7 +125,7 @@ $clips = tjc_clips();
 
 <section class="band on-ink">
 	<div class="band__pic">
-		<?php tjc_img( 'court', 'Steph in a cream shirt, sitting in a tented hotel courtyard', '60% 82%' ); ?>
+		<?php tjc_img( 'court', 'Steph in a cream shirt, sitting in a tented hotel courtyard', '60% 62%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
