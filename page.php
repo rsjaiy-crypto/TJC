@@ -1,18 +1,18 @@
-<?php get_header(); ?>
+<?php
+/**
+ * Any page without its own design.
+ *
+ * @package tjc
+ */
 
-<main id="main" class="section section--white">
-    <div class="wrap--mid">
-        <?php if ( have_posts() ) : while ( have_posts() ) : the_post(); ?>
-            <article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
-                <h1 style="font-family:var(--font-h);font-size:clamp(2rem,5vw,3.5rem);font-weight:300;color:var(--green);margin-bottom:2rem;">
-                    <?php the_title(); ?>
-                </h1>
-                <div style="font-size:1rem;line-height:1.85;color:var(--text-mid);">
-                    <?php the_content(); ?>
-                </div>
-            </article>
-        <?php endwhile; endif; ?>
-    </div>
-</main>
+defined( 'ABSPATH' ) || exit;
 
-<?php get_footer(); ?>
+get_header();
+while ( have_posts() ) :
+	the_post();
+	?>
+	<section class="sec sec--top on-sage"><h1 class="h1"><?php the_title(); ?></h1></section>
+	<section class="sec on-cream"><div class="narrow prose"><?php the_content(); ?></div></section>
+	<?php
+endwhile;
+get_footer();

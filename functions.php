@@ -1,58 +1,38 @@
 <?php
+/**
+ * The Jaiye Concierge theme.
+ *
+ * @package tjc
+ */
 
-function tjc_setup() {
-    add_theme_support( 'title-tag' );
-    add_theme_support( 'post-thumbnails' );
-    add_theme_support( 'html5', [
-        'search-form', 'comment-form', 'comment-list',
-        'gallery', 'caption', 'style', 'script',
-    ] );
-}
-add_action( 'after_setup_theme', 'tjc_setup' );
+defined( 'ABSPATH' ) || exit;
 
-function tjc_assets() {
-    wp_enqueue_style(
-        'tjc-fonts',
-        'https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap',
-        [],
-        null
-    );
-    wp_enqueue_style( 'tjc-style', get_stylesheet_uri(), [ 'tjc-fonts' ], '3.3.0' );
-    wp_enqueue_script( 'tjc-nav',          get_template_directory_uri() . '/js/navigation.js',    [], '3.3.0', true );
-    wp_enqueue_script( 'tjc-carousel',     get_template_directory_uri() . '/js/carousel.js',      [], '3.3.0', true );
-    wp_enqueue_script( 'tjc-scroll-reveal', get_template_directory_uri() . '/js/scroll-reveal.js', [], '3.3.0', true );
-}
-add_action( 'wp_enqueue_scripts', 'tjc_assets' );
+require __DIR__ . '/inc/settings.php';
+require __DIR__ . '/inc/helpers.php';
+require __DIR__ . '/inc/content.php';
+require __DIR__ . '/inc/setup.php';
+require __DIR__ . '/inc/seo.php';
+require __DIR__ . '/inc/forms.php';
 
-function tjc_favicon() {
-    $icon = esc_url( get_template_directory_uri() ) . '/assets/TJC-Favicon.png';
-    echo '<link rel="icon" type="image/png" href="' . $icon . '">' . "\n";
-    echo '<link rel="shortcut icon" href="' . $icon . '">' . "\n";
-    echo '<link rel="apple-touch-icon" href="' . $icon . '">' . "\n";
-}
-add_action( 'wp_head', 'tjc_favicon' );
+add_action( 'after_setup_theme', function () {
+	add_theme_support( 'title-tag' );
+	add_theme_support( 'post-thumbnails' );
+	add_theme_support( 'automatic-feed-links' );
+	add_theme_support( 'responsive-embeds' );
+	add_theme_support( 'html5', [ 'search-form', 'comment-form', 'comment-list', 'gallery', 'caption', 'style', 'script' ] );
+	$GLOBALS['content_width'] = 760;
+} );
 
-function tjc_document_title_parts( $title ) {
-    if ( is_front_page() ) {
-        return [
-            'title'   => 'The Jaiye Concierge',
-            'tagline' => 'Private Members\' Concierge',
-        ];
-    }
-    $title['site'] = 'The Jaiye Concierge';
-    unset( $title['tagline'] );
-    return $title;
-}
-add_filter( 'document_title_parts', 'tjc_document_title_parts' );
+add_action( 'wp_enqueue_scripts', function () {
+	$dir = get_template_directory();
+	$uri = get_template_directory_uri();
+	wp_enqueue_style( 'tjc', $uri . '/style.css', [], filemtime( $dir . '/style.css' ) );
+	wp_enqueue_script( 'tjc', $uri . '/js/site.js', [], filemtime( $dir . '/js/site.js' ), [ 'strategy' => 'defer', 'in_footer' => true ] );
+} );
 
-function tjc_title_separator() {
-    return '|';
-}
-add_filter( 'document_title_separator', 'tjc_title_separator' );
-
-function tjc_meta_description() {
-    if ( is_front_page() ) {
-        echo '<meta name="description" content="A private members\' concierge. Travel, health, access and lifestyle, handled quietly and precisely. London based, globally connected.">' . "\n";
-    }
-}
-add_action( 'wp_head', 'tjc_meta_description' );
+add_action( 'wp_head', function () {
+	foreach ( [ 'elsie', 'didact-gothic' ] as $font ) {
+		echo '<link rel="preload" href="' . esc_url( tjc_asset( "fonts/$font.woff2" ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+	}
+	echo '<script>document.documentElement.className="js"</script>' . "\n";
+}, 1 );
