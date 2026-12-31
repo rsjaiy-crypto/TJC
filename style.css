@@ -145,6 +145,10 @@ html:not(.js) .hero__play { display: none; }
 .partners__fora { display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 20px; font-size: 20px; }
 .partners__fora img { height: 40px; width: auto; }
 .partners__words { margin: 0 auto clamp(28px, 3vw, 44px); padding: 0 var(--px); max-width: calc(760px + 2 * var(--px)); }
+.partners__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px clamp(20px, 2.4vw, 48px); align-items: center; padding: 0 var(--px); max-width: 1760px; margin: 0 auto; }
+.partners__row img { width: 100%; height: clamp(64px, 6vw, 104px); object-fit: contain; }
+@media (min-width: 600px) { .partners__row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1200px) { .partners__row { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
 .roll { overflow: hidden; }
 .roll__track { display: flex; align-items: center; gap: 72px; width: max-content; padding-right: 72px; animation: roll 90s linear infinite; }
 .roll img { height: 92px; width: auto; max-width: none; flex: none; }
@@ -301,7 +305,7 @@ summary { cursor: pointer; padding: 20px 0; font-size: 24px; line-height: 1.25; 
 	.top__menu { display: flex; }
 	.top__toggle, .drawer { display: none !important; }
 	.band { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.band__pic { height: auto; min-height: 620px; }
+	.band__pic { height: auto; min-height: clamp(620px, 36vw, 900px); }
 	.band--flip .band__pic { order: 2; }
 	.areas button { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
 }

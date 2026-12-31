@@ -32,7 +32,7 @@ get_header();
 
 <section class="band on-ink">
 	<div class="band__pic">
-		<?php tjc_img( 'story', 'Steph in profile against a bright blue wall', '50% 60%' ); ?>
+		<?php tjc_img( 'story', 'Steph in profile against a bright blue wall', '50% 26%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
@@ -46,7 +46,7 @@ get_header();
 
 <section class="band band--flip on-forest">
 	<div class="band__pic">
-		<?php tjc_img( 'quad', 'Steph on a quad bike in the desert with both arms in the air', '50% 34%' ); ?>
+		<?php tjc_img( 'quad', 'Steph on a quad bike in the desert with both arms in the air', '50% 30%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
