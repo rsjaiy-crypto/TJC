@@ -118,12 +118,6 @@ get_header();
 					<p>Contact me. I’ll work with the hotel, airline or local team to sort it out.</p>
 				</div>
 			</details>
-			<details>
-				<summary>Can I travel with you?</summary>
-				<div class="answer">
-					<p>You can, on my group trips and reading retreats at Jaiye Journeys.</p>
-				</div>
-			</details>
 		</div>
 	</div>
 </section>

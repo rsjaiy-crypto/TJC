@@ -164,6 +164,5 @@ $clips = tjc_clips();
 	</div>
 </section>
 
-<?php get_template_part( 'parts/group-trips' ); ?>
 
 <?php get_footer(); ?>
