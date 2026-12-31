@@ -74,7 +74,7 @@ function tjc_levels() {
 /** About page photos: photo, caption, description, focus. */
 function tjc_polaroids() {
 	return [
-		[ 'fadwa', 'Aït Benhaddou, Morocco', 'Steph in an orange headscarf with her Morocco partner', '50% 38%' ],
+		[ 'ait-benhaddou', 'Aït Benhaddou, Morocco', 'Steph in an orange headscarf with her Morocco partner', '50% 38%' ],
 		[ 'colombia', 'Guatapé, Colombia', 'Steph in orange holding up a Colombian flag', '70% 50%' ],
 		[ 'thailand', 'Chiang Mai, Thailand', 'Steph at a temple overlooking Chiang Mai', '50% 40%' ],
 		[ 'cook', 'Cooking class, Bali', 'Steph laughing with a slotted spoon at a cooking class in Bali', '50% 12%' ],

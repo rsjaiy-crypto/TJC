@@ -97,7 +97,7 @@ $clips = tjc_clips();
 		<h2 class="h2">Some of my people on the ground</h2>
 		<p>I work with people I know and have travelled with. They look after you locally, while I look after everything else.</p>
 		<div class="people">
-			<div><?php tjc_img( 'fadwa', 'Steph smiling in an orange headscarf next to a friend with curly hair and glasses', '50% 40%' ); ?><?php tjc_plate( 'Aït Benhaddou, Morocco' ); ?></div>
+			<div><?php tjc_img( 'ait-benhaddou', 'Steph smiling in an orange headscarf next to a friend with curly hair and glasses', '50% 40%' ); ?><?php tjc_plate( 'Aït Benhaddou, Morocco' ); ?></div>
 			<div><?php tjc_img( 'maras', 'Steph in a red dress with a friend at the salt pans', '60% 78%' ); ?><?php tjc_plate( 'Maras salt pans, Peru' ); ?></div>
 		</div>
 	</div>

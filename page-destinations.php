@@ -17,7 +17,7 @@ get_header();
 
 <section class="band band--flip on-cream" id="morocco">
 	<div class="band__pic">
-		<?php tjc_img( 'fadwa', 'Steph in an orange headscarf with her Morocco partner, in front of earthen buildings', '50% 45%' ); ?>
+		<?php tjc_img( 'ait-benhaddou', 'Steph in an orange headscarf with her Morocco partner, in front of earthen buildings', '50% 45%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
