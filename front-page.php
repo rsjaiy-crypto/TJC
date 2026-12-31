@@ -1,245 +1,169 @@
 <?php
+/**
+ * Home.
+ *
+ * @package tjc
+ */
+
+defined( 'ABSPATH' ) || exit;
+
 get_header();
-$t = esc_url( get_template_directory_uri() );
-?>
-
-<!-- ============================================================
-     HERO CAROUSEL
-============================================================ -->
-<section class="hero-carousel" aria-label="Introduction">
-
-    <div class="hero-slides">
-        <div class="hero-slide" style="--slide-img: url('<?php echo $t; ?>/assets/Hero-Yacht.jpg');"></div>
-        <div class="hero-slide" style="--slide-img: url('<?php echo $t; ?>/assets/Hero-Thailand.jpg');"></div>
-        <div class="hero-slide" style="--slide-img: url('<?php echo $t; ?>/assets/Hero-Private-Jet.jpg');"></div>
-        <div class="hero-slide" style="--slide-img: url('<?php echo $t; ?>/assets/Hero-Yacht-and%20-Sea.jpg');"></div>
-    </div>
-
-    <div class="hero-content">
-        <em class="hero-word">Enjoy.</em>
-        <p class="hero-sub">A private members' concierge. London based, globally connected.</p>
-        <a href="<?php echo esc_url( home_url( '/membership/' ) ); ?>" class="btn-outline">
-            Explore Membership
-        </a>
-    </div>
-
-    <div class="hero-dots" aria-hidden="true">
-        <button class="hero-dot"></button>
-        <button class="hero-dot"></button>
-        <button class="hero-dot"></button>
-        <button class="hero-dot"></button>
-    </div>
-
-</section>
-
-<!-- ============================================================
-     PARTNER LOGOS — CONTINUOUS MARQUEE
-============================================================ -->
-<?php
-$partners = [
-    'partner-Virtuoso.png'                          => 'Virtuoso',
-    'partner-Four-Seasons.png'                      => 'Four Seasons',
-    'partner-rosewood.png'                          => 'Rosewood',
-    'partner-dorchester-collection.png'             => 'Dorchester Collection',
-    'partner-Oetker-Collection.png'                 => 'Oetker Collection',
-    'partner-jumeirah.png'                          => 'Jumeirah',
-    'partner-one-only.png'                          => 'One&Only',
-    'Partner-Bellini-Club.png'                      => 'Bellini Club',
-    'partner-belmond-bellini-club.png'              => 'Belmond Bellini Club',
-    'partner-Design-Hotels.png'                     => 'Design Hotels',
-    'partner-The_Leading_Hotels-of-the-World.png'   => 'The Leading Hotels of the World',
-    'partner-preferred-hotels-and-resorts.png'      => 'Preferred Hotels & Resorts',
-    'partner-relais.png'                            => 'Relais & Châteaux',
-    'partner-slh.png'                               => 'Small Luxury Hotels',
-    'partner-Fontenille.png'                        => 'Fontenille',
-    'partner-Hyatt-Prive.png'                       => 'Hyatt Privé',
-    'partner-hilton-impresario.png'                 => 'Hilton Impresario',
-    'partner-InterContinental-Hotels-Group-Logo.png'=> 'IHG',
-    'partner-Omni.png'                              => 'Omni Hotels',
-    'partner-Standard-Hotels.png'                   => 'The Standard',
-    'partner-firmdale.png'                          => 'Firmdale Hotels',
-    'partner-mercer.png'                            => 'Mercer',
-    'partner-fan-club.png'                          => 'Fan Club',
-    'partner-pennclub.png'                          => 'Penn Club',
-    'partner-Club1897.png'                          => 'Club 1897',
-    'partner-COOLROOMS.png'                         => 'Cool Rooms',
-    'partner-Couture.png'                           => 'Couture',
-    'partner-RF.Knights.Black.png'                  => 'RF Knights',
+$places = [
+	[ 'morocco', 'madrasa', 'Morocco', 'Riads, medinas and the desert', 'Steph in front of a carved and tiled doorway in Morocco', '50% 80%' ],
+	[ 'peru', 'peru', 'Peru', 'Lima, Cusco and Machu Picchu', 'Steph in a red woven poncho in Peru, next to a llama', '60% 80%' ],
+	[ 'bali', 'balipool', 'Bali', 'Slow days and island hopping', 'A white parasol and loungers by a pool in Bali', '50% 50%' ],
+	[ 'seville', 'gate', 'Seville', 'Southern Spain at its best', 'Steph leaning in a wrought iron gateway in Seville', '88% 50%' ],
 ];
+$clips = tjc_clips();
 ?>
-<section class="marquee-section" aria-label="Trusted partners">
-    <p class="marquee-intro">Through our travel arm, Jaiye Journeys, we hold membership of the world's leading preferred partner programmes.</p>
-    <div class="marquee-track">
 
-        <div class="marquee-inner" aria-hidden="false">
-            <?php foreach ( $partners as $file => $alt ) : ?>
-            <img src="<?php echo $t; ?>/assets/<?php echo esc_attr( $file ); ?>"
-                 alt="<?php echo esc_attr( $alt ); ?>"
-                 class="partner-logo"
-                 loading="lazy">
-            <?php endforeach; ?>
-        </div>
-
-        <div class="marquee-inner" aria-hidden="true">
-            <?php foreach ( $partners as $file => $alt ) : ?>
-            <img src="<?php echo $t; ?>/assets/<?php echo esc_attr( $file ); ?>"
-                 alt=""
-                 class="partner-logo"
-                 loading="lazy">
-            <?php endforeach; ?>
-        </div>
-
-    </div>
+<section class="band band--flip on-sage hero">
+	<div class="band__pic">
+		<video class="js-film" muted loop playsinline preload="metadata" poster="<?php echo esc_url( tjc_asset( 'video/travels.webp' ) ); ?>" src="<?php echo esc_url( tjc_asset( 'video/travels.mp4' ) ); ?>" data-clips="<?php echo esc_attr( wp_json_encode( $clips ) ); ?>" aria-label="Short clips from Steph’s travels: dancing on a temple terrace, a jetty over turquoise water, a lake, a boat among limestone islands and a waterfall"></video>
+		<button type="button" class="hero__play js-play">Play</button>
+		<p class="plate js-where"><?php echo esc_html( $clips[0][1] ); ?></p>
+	</div>
+	<div class="band__words">
+		<div class="stack">
+			<h1 class="hero__title">Enjoy life<span class="dot">.</span></h1>
+			<p class="hero__script">I’ll plan the travel.</p>
+			<p class="lead">I’m Steph, a travel advisor and concierge from London, and a digital nomad. I plan trips, celebrations and corporate travel for clients all over the world, with perks you can’t get by booking direct.</p>
+			<div class="with-link">
+				<a class="btn" href="<?php tjc_url( 'trip' ); ?>">Plan my trip</a>
+				<a class="text-link" href="#perks">Book a hotel yourself</a>
+			</div>
+		</div>
+	</div>
 </section>
 
-<!-- ============================================================
-     OUR PROMISE
-============================================================ -->
-<section class="promise-section">
-    <div class="container--sm center">
-        <span class="section-label">Our Promise</span>
-        <span class="brass-rule"></span>
-        <p class="promise-quote" id="promise-quote"></p>
-        <script>
-        (function () {
-          var quotes = [
-            "You’ve built a life worth enjoying.",
-            "Enjoy your life. We’ll handle the rest.",
-            "The life you’ve built deserves to be lived.",
-            "Your time is the one thing we can’t replace."
-          ];
-          var el = document.getElementById('promise-quote');
-          if (el) el.textContent = quotes[Math.floor(Math.random() * quotes.length)];
-        })();
-        </script>
-        <p class="promise-body">We exist for people who have built lives worth enjoying, and rarely have the time to enjoy them. Our work is quiet, precise and personal: removing friction so the moments that matter are the ones you remember.</p>
-        <p class="promise-pillars">Travel. Health. Access. Enjoyment.</p>
-    </div>
+<?php get_template_part( 'parts/partners', null, [ 'on' => 'on-cream', 'crest' => true ] ); ?>
+
+<section class="needs on-forest" id="need">
+	<div class="needs__head">
+		<h2 class="h2">Tell me what you need</h2>
+		<div class="chips js-needs" hidden>
+			<?php foreach ( tjc_needs() as $i => $n ) : ?>
+				<button type="button" aria-pressed="<?php echo 0 === $i ? 'true' : 'false'; ?>" aria-controls="need-<?php echo (int) $i; ?>"><?php echo esc_html( $n[0] ); ?></button>
+			<?php endforeach; ?>
+		</div>
+	</div>
+	<div class="needs__panels" aria-live="polite">
+		<?php foreach ( tjc_needs() as $i => $n ) : ?>
+			<div class="band on-ink<?php echo $i % 2 ? '' : ' band--flip'; ?>" id="need-<?php echo (int) $i; ?>">
+				<div class="band__pic"><?php tjc_img( $n[5], $n[6], $n[7] ); ?></div>
+				<div class="band__words">
+					<div class="stack">
+						<h3 class="needs__title"><?php echo esc_html( $n[1] ); ?></h3>
+						<p><?php echo esc_html( $n[2] ); ?></p>
+						<div class="with-note">
+							<a class="btn" href="<?php tjc_url( $n[4] ); ?>"><?php echo esc_html( $n[3] ); ?></a>
+							<?php
+							if ( 0 === $i ) {
+								tjc_note( 'start here' );
+							}
+							?>
+						</div>
+					</div>
+				</div>
+			</div>
+		<?php endforeach; ?>
+	</div>
 </section>
 
-<!-- ============================================================
-     WHO WE SERVE
-============================================================ -->
-<section class="who-section">
-    <div class="container">
-        <span class="section-label">Who We Serve</span>
-        <div class="who-grid">
-            <h2 class="who-heading">Designed for the way you actually live.</h2>
-            <div class="who-body">
-                <p>London is part of your life. Sometimes your main base, sometimes a regular stop between New York, Dubai, Lagos, or wherever else home is. You've succeeded across entrepreneurship, finance, tech, law, or the creative industries. Time, not money, is the scarce resource.</p>
-                <p>You already work with private specialists: your banker, your lawyer, your accountant. You don't yet have one person who coordinates the moving parts of your life.</p>
-                <p>You travel often. Sometimes for business, sometimes for the moments that matter most: a society wedding abroad, a milestone birthday somewhere private, a discreet consultation in London. Your family is part of the equation.</p>
-                <p>That's what we're here for.</p>
-            </div>
-        </div>
-    </div>
+<section class="places on-cream">
+	<div class="places__head">
+		<h2 class="h2">Where I specialise</h2>
+		<p>I plan travel all over the world. These are the four destinations I know best.</p>
+	</div>
+	<div class="places__row">
+		<?php foreach ( $places as $p ) : ?>
+			<a href="<?php echo esc_url( tjc_link( 'destinations' ) . '#' . $p[0] ); ?>">
+				<?php tjc_img( $p[1], $p[4], $p[5], '(min-width: 1100px) 25vw, (min-width: 560px) 50vw, 100vw' ); ?>
+				<span class="places__name"><?php echo esc_html( $p[2] ); ?>
+					<?php
+					if ( 'peru' === $p[0] ) {
+						tjc_note( 'my favourite' );
+					}
+					?>
+				</span>
+				<span class="places__line"><?php echo esc_html( $p[3] ); ?></span>
+			</a>
+		<?php endforeach; ?>
+	</div>
 </section>
 
-<!-- ============================================================
-     FOUR AREAS OF CRAFT
-============================================================ -->
-<section class="craft-section">
-    <div class="container">
-        <span class="section-label">What We Do</span>
-        <h2 class="craft-heading">Four areas of craft.</h2>
-    </div>
-
-    <div class="craft-grid">
-
-        <div class="craft-tile" style="--tile-img: url('<?php echo $t; ?>/assets/membership-transport.jpeg');">
-            <span class="craft-tile__num">I.</span>
-            <div class="craft-tile__inner">
-                <h3 class="craft-tile__title">Private Travel</h3>
-                <p class="craft-tile__body">FORA-certified luxury travel advisory, delivered through Jaiye Journeys. Multi-city itineraries, private aviation and last-minute reroutes. Every journey handled from departure to return.</p>
-            </div>
-        </div>
-
-        <div class="craft-tile" style="--tile-img: url('<?php echo $t; ?>/assets/membership-health.jpeg');">
-            <span class="craft-tile__num">II.</span>
-            <div class="craft-tile__inner">
-                <h3 class="craft-tile__title">Medical Concierge</h3>
-                <p class="craft-tile__body">Specialist consultations in London, with end-to-end logistics from arrival to recovery. We don't give medical advice. We coordinate the people who do.</p>
-            </div>
-        </div>
-
-        <div class="craft-tile" style="--tile-img: url('<?php echo $t; ?>/assets/membership-entertainment-experience-bookings.jpeg');">
-            <span class="craft-tile__num">III.</span>
-            <div class="craft-tile__inner">
-                <h3 class="craft-tile__title">Lifestyle &amp; Access</h3>
-                <p class="craft-tile__body">Sold-out tables, private events, sporting and cultural occasions, weddings and milestone moments.</p>
-            </div>
-        </div>
-
-        <div class="craft-tile" style="--tile-img: url('<?php echo $t; ?>/assets/membership-home-managment.jpeg');">
-            <span class="craft-tile__num">IV.</span>
-            <div class="craft-tile__inner">
-                <h3 class="craft-tile__title">Household &amp; Personal Logistics</h3>
-                <p class="craft-tile__body">Property viewings, document handling, cross-border shipping and household coordination. A UK-based team on the ground for the things that have to happen in person.</p>
-            </div>
-        </div>
-
-    </div>
+<section class="sec on-sage">
+	<div class="stack">
+		<h2 class="h2">Some of my people on the ground</h2>
+		<p>I work with people I know and have travelled with. They look after you locally, while I look after everything else.</p>
+		<div class="people">
+			<div><?php tjc_img( 'fadwa', 'Steph smiling in an orange headscarf next to a friend with curly hair and glasses', '50% 40%' ); ?><?php tjc_plate( 'Aït Benhaddou, Morocco' ); ?></div>
+			<div><?php tjc_img( 'maras', 'Steph in a red dress with a friend at the salt pans', '60% 78%' ); ?><?php tjc_plate( 'Maras salt pans, Peru' ); ?></div>
+		</div>
+	</div>
 </section>
 
-<!-- ============================================================
-     WHY US
-============================================================ -->
-<section class="why-section">
-    <div class="container">
-        <span class="section-label">Why Us</span>
-        <h2 class="why-heading">Why us.</h2>
+<?php get_template_part( 'parts/how-it-works', null, [ 'on' => 'on-forest' ] ); ?>
 
-        <div class="why-list">
-
-            <div class="why-item">
-                <span class="why-numeral">I.</span>
-                <div>
-                    <h3 class="why-title">Cultural fluency, by design.</h3>
-                    <p class="why-body">We understand the protocols, the calendars, the names and the assumptions you should never have to explain. Your world is familiar to us, wherever it spans.</p>
-                </div>
-            </div>
-
-            <div class="why-item">
-                <span class="why-numeral">II.</span>
-                <div>
-                    <h3 class="why-title">Founder-led. Deliberately finite.</h3>
-                    <p class="why-body">A small number of clients, served personally. You're not handed off to a junior account manager. The relationship is with the person whose name is on the door.</p>
-                </div>
-            </div>
-
-            <div class="why-item">
-                <span class="why-numeral">III.</span>
-                <div>
-                    <h3 class="why-title">Travel and health as specialisms.</h3>
-                    <p class="why-body">Most concierges treat travel as a booking task and health as a referral. We treat both as core craft: FORA-certified travel advisory, medical concierge coordination from consultation to recovery.</p>
-                </div>
-            </div>
-
-            <div class="why-item">
-                <span class="why-numeral">IV.</span>
-                <div>
-                    <h3 class="why-title">The Jaiye ethos.</h3>
-                    <p class="why-body">Jaiye is Yoruba for enjoy life. That's the working principle. We take the friction out of your life so you can actually enjoy it.</p>
-                </div>
-            </div>
-
-        </div>
-    </div>
+<section class="sec on-sage">
+	<div class="quotes js-quotes">
+		<h2 class="h2 h2--m">Kind words</h2>
+		<div class="quotes__list" aria-live="polite">
+			<?php foreach ( tjc_quotes() as $q ) : ?>
+				<figure class="quote">
+					<blockquote>“<?php echo esc_html( $q[0] ); ?>”</blockquote>
+					<figcaption><?php echo esc_html( $q[1] ); ?></figcaption>
+				</figure>
+			<?php endforeach; ?>
+		</div>
+		<div class="quotes__buttons" hidden>
+			<button type="button" class="btn btn--small">Previous</button>
+			<button type="button" class="btn btn--small">Next</button>
+		</div>
+	</div>
 </section>
 
-<!-- ============================================================
-     MEMBERSHIP CTA
-============================================================ -->
-<section class="home-cta-section">
-    <div class="container--sm center">
-        <span class="section-label">Membership</span>
-        <span class="brass-rule"></span>
-        <h2 class="home-cta-heading">Membership is how we work together.</h2>
-        <p class="home-cta-body">TJC operates on a private retainer. No ad-hoc bookings, no open enquiries. A small number of clients, each known well, each served properly.</p>
-        <a href="<?php echo esc_url( home_url( '/membership/' ) ); ?>" class="btn-outline">
-            View Membership
-        </a>
-    </div>
+<section class="band on-ink">
+	<div class="band__pic">
+		<?php tjc_img( 'court', 'Steph in a cream shirt, sitting in a tented hotel courtyard', '60% 82%' ); ?>
+	</div>
+	<div class="band__words">
+		<div class="stack">
+			<h2 class="h2">The Enjoyment Club</h2>
+			<p>For people with more going on than hours to run it. Your travel, your diary and your home are looked after by one person who knows you well.</p>
+			<a class="btn" href="<?php tjc_url( 'club' ); ?>">See how it works</a>
+		</div>
+	</div>
 </section>
+
+<section class="sec on-cream" id="perks">
+	<div class="split">
+		<div class="stack">
+			<h2 class="h2">Keep the perks</h2>
+			<p>You can book hotels through my page and still get the extras where the hotel offers them. Tell me who you are and I’ll take you there.</p>
+		</div>
+		<div class="card on-sage">
+			<?php if ( tjc_form_sent( 'perks' ) ) : ?>
+				<div class="stack" role="status">
+					<p class="card__big">You’re in.</p>
+					<p>My booking page is ready when you are.</p>
+					<a class="btn" href="<?php tjc_url( 'booking' ); ?>">Browse hotels</a>
+				</div>
+			<?php else : ?>
+				<form method="post" action="<?php tjc_url( 'home' ); ?>#perks" class="form">
+					<?php
+					tjc_form_fields( 'perks' );
+					tjc_input( 'full_name', 'First name', 'text', 'given-name' );
+					tjc_input( 'email', 'Email', 'email', 'email' );
+					?>
+					<button class="btn" type="submit">Take me to the booking page</button>
+					<p class="form__small">You’ll also join my email list for hotel offers and travel ideas. Unsubscribe whenever you like. <a href="<?php tjc_url( 'privacy' ); ?>">Privacy policy</a></p>
+				</form>
+			<?php endif; ?>
+		</div>
+	</div>
+</section>
+
+<?php get_template_part( 'parts/group-trips' ); ?>
 
 <?php get_footer(); ?>
