@@ -15,6 +15,8 @@ get_header();
 	<p class="lead">From one hotel night to a full itinerary, choose the level of help you need. Every booking comes with my Fora perks where the hotel offers them.</p>
 </section>
 
+<?php get_template_part( 'parts/partners', null, [ 'on' => 'on-white', 'crest' => false, 'still' => true ] ); ?>
+
 <section class="band band--flip on-cream" id="trips">
 	<div class="band__pic">
 		<?php tjc_img( 'jetty', 'A wooden jetty over turquoise water', '50% 60%' ); ?>
@@ -138,8 +140,6 @@ get_header();
 </section>
 
 <?php get_template_part( 'parts/how-it-works', null, [ 'on' => 'on-cream' ] ); ?>
-
-<?php get_template_part( 'parts/partners', null, [ 'on' => 'on-white', 'crest' => false ] ); ?>
 
 <section class="sec on-sage">
 	<div class="closing">

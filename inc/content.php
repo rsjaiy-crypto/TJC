@@ -90,6 +90,11 @@ function tjc_polaroids() {
 	];
 }
 
+/** The logos in the still row on Services. Eight fit one line on a computer. */
+function tjc_partners_known() {
+	return [ 'virtuoso', 'four-seasons', 'rosewood', 'mandarin-oriental', 'the-peninsula', 'belmond', 'one-only', 'the-leading-hotels-of-the-world' ];
+}
+
 /** Hotel partner logos in assets/partners. */
 function tjc_partners() {
 	return [
