@@ -134,7 +134,10 @@ get_header();
 			<h2 class="h2">Didn’t find your answer?</h2>
 			<p>Send me a note and I’ll get back to you.</p>
 		</div>
-		<a class="btn" href="<?php tjc_url( 'mail' ); ?>">Email me</a>
+		<div class="with-link">
+			<a class="btn" href="<?php tjc_url( 'whatsapp' ); ?>">WhatsApp me</a>
+			<a class="btn" href="<?php tjc_url( 'mail' ); ?>">Email me</a>
+		</div>
 	</div>
 </section>
 

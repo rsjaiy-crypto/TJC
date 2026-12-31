@@ -14,6 +14,7 @@ function tjc_settings_fields() {
 		'link_flights'    => [ 'Flights form', 'https://tally.so/r/eq6rp0', 'The "Sort my flights" buttons.' ],
 		'link_booking'    => [ 'Fora booking page', 'https://trips.foratravel.com/the-jaiye-concierge/book', 'Where people go after the "Keep the perks" form.' ],
 		'link_journeys'   => [ 'Jaiye Journeys trips', 'https://jaiyejourneys.com/our-journeys/', '' ],
+		'link_whatsapp'   => [ 'WhatsApp', 'https://wa.me/message/2CNQM6SDUSMAE1', 'The WhatsApp links in the footer and at the end of Questions.' ],
 		'link_instagram'  => [ 'Instagram', 'https://www.instagram.com/thejaiyeconcierge', '' ],
 		'link_forauk'     => [ 'Fora UK booking conditions', 'https://www.foratravel.com/legal/uk-terms-of-use', '' ],
 		'email_public'    => [ 'Email shown on the site', 'enjoy@thejaiyeconcierge.com', '' ],

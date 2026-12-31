@@ -26,6 +26,7 @@
 			<p class="foot__title">Say hello</p>
 			<a href="<?php tjc_url( 'trip' ); ?>">Plan my trip</a>
 			<a href="<?php tjc_url( 'mail' ); ?>"><?php echo esc_html( tjc_opt( 'email_public' ) ); ?></a>
+			<a href="<?php tjc_url( 'whatsapp' ); ?>">WhatsApp</a>
 			<a href="<?php tjc_url( 'instagram' ); ?>">Instagram</a>
 		</nav>
 	</div>
