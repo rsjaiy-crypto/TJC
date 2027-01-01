@@ -58,7 +58,7 @@ get_header();
 
 <section class="band band--flip on-sage" id="bali">
 	<div class="band__pic">
-		<?php tjc_img( 'bali-table', 'Balinese dishes on a wooden table in a tropical garden', '50% 80%' ); ?>
+		<?php tjc_img( 'terraces', 'Palm trees above the rice terraces in Bali', '35% 52%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
@@ -77,7 +77,7 @@ get_header();
 
 <section class="band on-forest" id="seville">
 	<div class="band__pic">
-		<?php tjc_img( 'gate', 'Steph leaning in a wrought iron gateway in Seville', '88% 50%' ); ?>
+		<?php tjc_img( 'skyline', 'Sunset over the rooftops of Seville, with the Giralda tower', '45% 60%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
