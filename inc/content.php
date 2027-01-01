@@ -50,7 +50,7 @@ function tjc_love() {
 		[
 			'quote' => 'She genuinely took our preferences into account when making recommendations. She didn’t just book something generic. We’d happily use her again and wouldn’t hesitate to recommend her to anyone looking for a travel advisor who puts in the work.',
 			'name'  => 'Jermaine R',
-			'what'  => 'Hotel stay, booked through Fora',
+			'what'  => 'Hotel stay, October 2025',
 			'photo' => 'love-jermaine',
 			'alt'   => 'Jermaine on the trip',
 			'focus' => '50% 50%',
@@ -65,18 +65,18 @@ function tjc_love() {
 		],
 		[
 			'quote' => 'Thank you for being different. Your personality really allows you and your services to stand out compared to others I’ve come across in the past. I can’t wait to book my next travels with you again.',
-			'name'  => 'Sam S, London',
+			'name'  => 'Sam S, producer and sound engineer, London',
 			'what'  => 'Business trip to Faro',
 			'photo' => 'love-sam',
 			'alt'   => 'Sam on the trip',
 			'focus' => '50% 50%',
 		],
 		[
-			'quote' => 'Transport is always ready and waiting anywhere we land. Everything just flows better.',
-			'name'  => 'John',
-			'what'  => 'Group travel',
-			'photo' => 'love-john',
-			'alt'   => 'John on the trip',
+			'quote' => 'Better organisation, transport is always ready and waiting anywhere we land. Everything just flows better.',
+			'name'  => 'Big J Music', // Ask before naming the band he was touring with.
+			'what'  => 'Flights, hotels and transfers for a live band’s back-to-back shows in Italy and Spain',
+			'photo' => 'love-bigj',
+			'alt'   => 'Big J on tour',
 			'focus' => '50% 50%',
 		],
 	];
