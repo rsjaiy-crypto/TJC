@@ -34,6 +34,7 @@ function tjc_needs() {
  * The Client Love page and the homepage quotes. Clients' own words: shorten them, but don't reword them.
  * 'photo' is a name in inc/photos.php. Until the photo is there, only the words
  * show. Use a photo of the person who wrote the review, or of their trip.
+ * 'pair' is an optional second photo beside it: name, alt text, focus.
  */
 function tjc_love() {
 	return [
@@ -58,8 +59,9 @@ function tjc_love() {
 			'name'  => 'Sam S, producer and sound engineer',
 			'what'  => 'Summer tour travel · Milan, Lake Como, Cyprus, Atlanta and Los Angeles',
 			'photo' => 'love-sam',
-			'alt'   => 'Sam on the trip',
+			'alt'   => 'Wireless sound kit set up for an outdoor show, with hills behind',
 			'focus' => '50% 50%',
+			'pair'  => [ 'love-sam-firepit', 'A fire pit with cushioned seats around it, on a terrace with palms', '50% 50%' ],
 		],
 		[
 			'quote' => 'Better organisation, transport is always ready and waiting anywhere we land. Everything just flows better.',

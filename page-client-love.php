@@ -27,7 +27,14 @@ $on = [ 'on-sage', 'on-forest', 'on-cream', 'on-ink' ];
 	<?php $pic = tjc_has_img( $r['photo'] ); ?>
 	<section class="<?php echo esc_attr( ( $pic ? 'band ' . ( $i % 2 ? 'band--flip ' : '' ) : 'sec ' ) . $on[ $i % 4 ] ); ?>">
 		<?php if ( $pic ) : ?>
-			<div class="band__pic"><?php tjc_img( $r['photo'], $r['alt'], $r['focus'] ); ?></div>
+			<div class="band__pic<?php echo empty( $r['pair'] ) ? '' : ' band__pic--pair'; ?>">
+				<?php
+				tjc_img( $r['photo'], $r['alt'], $r['focus'] );
+				if ( ! empty( $r['pair'] ) ) {
+					tjc_img( $r['pair'][0], $r['pair'][1], $r['pair'][2] );
+				}
+				?>
+			</div>
 			<div class="band__words">
 		<?php endif; ?>
 		<figure class="quote<?php echo $pic ? '' : ' love'; ?>">
