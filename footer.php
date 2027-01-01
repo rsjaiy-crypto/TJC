@@ -13,6 +13,7 @@
 			<?php foreach ( tjc_menu() as $name => $label ) : ?>
 				<a href="<?php tjc_url( $name ); ?>"><?php echo esc_html( $label ); ?></a>
 			<?php endforeach; ?>
+			<a href="<?php tjc_url( 'love' ); ?>">Client love</a>
 		</nav>
 		<nav aria-label="Good to know">
 			<p class="foot__title">Good to know</p>

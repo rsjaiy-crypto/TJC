@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const TJC_SETUP = '4';
+const TJC_SETUP = '5';
 
 function tjc_setup_pages() {
 	return [
@@ -16,6 +16,7 @@ function tjc_setup_pages() {
 		'destinations'       => 'Destinations',
 		'the-enjoyment-club' => 'The Enjoyment Club',
 		'about'              => 'About',
+		'client-love'        => 'Client Love',
 		'blog'               => 'Blog',
 		'questions'          => 'Questions',
 		'terms'              => 'Terms',
@@ -28,12 +29,13 @@ add_action( 'init', function () {
 	if ( get_option( 'tjc_setup' ) === TJC_SETUP ) {
 		return;
 	}
+	$first = ! get_option( 'tjc_setup' ); // After that, pages Steph has hidden stay hidden.
 	update_option( 'tjc_setup', TJC_SETUP );
 	foreach ( tjc_setup_pages() as $slug => $title ) {
 		$page = get_page_by_path( $slug );
 		if ( ! $page ) {
 			wp_insert_post( [ 'post_type' => 'page', 'post_status' => 'publish', 'post_title' => $title, 'post_name' => $slug, 'comment_status' => 'closed' ] );
-		} elseif ( 'publish' !== $page->post_status ) {
+		} elseif ( $first && 'publish' !== $page->post_status ) {
 			wp_update_post( [ 'ID' => $page->ID, 'post_status' => 'publish', 'post_name' => $slug ] );
 		}
 	}

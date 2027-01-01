@@ -120,6 +120,7 @@ $clips = tjc_clips();
 			<button type="button" class="btn btn--small">Previous</button>
 			<button type="button" class="btn btn--small">Next</button>
 		</div>
+		<p><a class="text-link" href="<?php tjc_url( 'love' ); ?>">Read more client love</a></p>
 	</div>
 </section>
 

@@ -23,6 +23,7 @@ function tjc_link( $name ) {
 		'club'         => '/the-enjoyment-club/',
 		'join'         => '/the-enjoyment-club/#join',
 		'about'        => '/about/',
+		'love'         => '/client-love/',
 		'blog'         => '/blog/',
 		'questions'    => '/questions/',
 		'terms'        => '/terms/',
@@ -67,6 +68,11 @@ function tjc_img( $name, $alt, $focus = '50% 50%', $sizes = '(min-width: 900px) 
 		esc_attr( $focus ),
 		$eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'
 	);
+}
+
+/** Is this photo in inc/photos.php? */
+function tjc_has_img( $name ) {
+	return isset( ( require __DIR__ . '/photos.php' )[ $name ] );
 }
 
 /** The small handwritten coral notes. Two a page at most, never on sage. */

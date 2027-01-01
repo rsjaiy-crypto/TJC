@@ -40,6 +40,48 @@ function tjc_quotes() {
 	];
 }
 
+/**
+ * The Client Love page. Clients' own words: shorten them, but don't reword them.
+ * 'photo' is a name in inc/photos.php. Until the photo is there, only the words
+ * show. Use a photo of the person who wrote the review, or of their trip.
+ */
+function tjc_love() {
+	return [
+		[
+			'quote' => 'She genuinely took our preferences into account when making recommendations. She didn’t just book something generic. We’d happily use her again and wouldn’t hesitate to recommend her to anyone looking for a travel advisor who puts in the work.',
+			'name'  => 'Jermaine R',
+			'what'  => 'Hotel stay, booked through Fora',
+			'photo' => 'love-jermaine',
+			'alt'   => 'Jermaine on the trip',
+			'focus' => '50% 50%',
+		],
+		[
+			'quote' => 'Her processes are smooth, intuitive, and clearly structured, which made it effortless for our team and our guests to follow along and stay informed at every stage. We would gladly work with Steph again.',
+			'name'  => 'Jessica Togun, CIMA Events',
+			'what'  => 'Travel and logistics for events',
+			'photo' => 'love-jessica',
+			'alt'   => 'Jessica at an event',
+			'focus' => '50% 50%',
+		],
+		[
+			'quote' => 'Thank you for being different. Your personality really allows you and your services to stand out compared to others I’ve come across in the past. I can’t wait to book my next travels with you again.',
+			'name'  => 'Sam S, London',
+			'what'  => 'Business trip to Faro',
+			'photo' => 'love-sam',
+			'alt'   => 'Sam on the trip',
+			'focus' => '50% 50%',
+		],
+		[
+			'quote' => 'Transport is always ready and waiting anywhere we land. Everything just flows better.',
+			'name'  => 'John',
+			'what'  => 'Group travel',
+			'photo' => 'love-john',
+			'alt'   => 'John on the trip',
+			'focus' => '50% 50%',
+		],
+	];
+}
+
 /** How it works. */
 function tjc_steps() {
 	return [

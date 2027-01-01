@@ -21,6 +21,7 @@ To go back, revert the merge on `main`. The old pages (Membership, Contact) are 
 | Links to forms, email addresses, Klaviyo, Analytics | WordPress: Settings > Concierge site |
 | Form messages and sign-ups | WordPress: Messages |
 | Lists: quotes, life areas, levels, Polaroids, partner logos | `inc/content.php` |
+| Reviews on Client Love | `tjc_love()` in `inc/content.php` |
 | Page wording | `front-page.php` and `page-{address}.php` |
 | Photos | `assets/img`, two sizes each, listed in `inc/photos.php` |
 | Colours, fonts, spacing | top of `style.css` |

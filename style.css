@@ -189,6 +189,8 @@ html:not(.js) .hero__play { display: none; }
 .quote blockquote { font-size: clamp(25px, 2.9vw, 42px); line-height: 1.25; }
 .quotes.is-live .quote { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity .35s ease; }
 .quotes.is-live .quote.is-on { visibility: visible; opacity: 1; }
+.quote.love { max-width: 1080px; margin: 0 auto; }
+.band .quote blockquote { font-size: clamp(25px, 2.3vw, 36px); }
 .quotes__buttons, .polaroids__buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- Forms ---------- */

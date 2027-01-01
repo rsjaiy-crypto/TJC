@@ -18,6 +18,7 @@ function tjc_seo_pages() {
 		'destinations'       => [ 'Morocco, Peru, Bali and Seville trips', 'Tailored trips to Morocco, Peru, Bali and Seville from a travel advisor who has spent time in each, with trusted people on the ground.' ],
 		'the-enjoyment-club' => [ 'The Enjoyment Club, a personal concierge membership', 'A private concierge membership for busy people. Your travel, your diary and your home looked after by one person, all year round.' ],
 		'about'              => [ 'About Steph, travel advisor and concierge', 'Meet Steph, the Nigerian-British travel advisor and concierge from London behind The Jaiye Concierge.' ],
+		'client-love'        => [ 'Client love and reviews', 'What clients say about planning trips, business travel and events with Steph at The Jaiye Concierge, in their own words.' ],
 		'blog'               => [ 'The Journal', 'Destination advice, hotel notes and ways to get more from your trip.' ],
 		'questions'          => [ 'Questions about fees, perks and booking', 'What a travel advisor costs, how hotel perks work, how your booking is protected and what happens if plans change.' ],
 		'terms'              => [ 'Terms', 'The terms for travel planning, booking help and membership with The Jaiye Concierge.' ],
