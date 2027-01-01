@@ -107,12 +107,15 @@ $clips = tjc_clips();
 
 <section class="sec on-sage">
 	<div class="quotes js-quotes">
-		<h2 class="h2 h2--m">Kind words</h2>
+		<div class="quotes__head">
+			<h2 class="h2">“You were born to do this!”</h2>
+			<p>Anca B, from my group in Medellín</p>
+		</div>
 		<div class="quotes__list" aria-live="polite">
-			<?php foreach ( tjc_quotes() as $q ) : ?>
+			<?php foreach ( tjc_love() as $q ) : ?>
 				<figure class="quote">
-					<blockquote>“<?php echo esc_html( $q[0] ); ?>”</blockquote>
-					<figcaption><?php echo esc_html( $q[1] ); ?></figcaption>
+					<blockquote>“<?php echo esc_html( $q['quote'] ); ?>”</blockquote>
+					<figcaption><?php echo esc_html( $q['name'] ); ?><br><?php echo esc_html( $q['what'] ); ?></figcaption>
 				</figure>
 			<?php endforeach; ?>
 		</div>
@@ -120,7 +123,7 @@ $clips = tjc_clips();
 			<button type="button" class="btn btn--small">Previous</button>
 			<button type="button" class="btn btn--small">Next</button>
 		</div>
-		<p><a class="text-link" href="<?php tjc_url( 'love' ); ?>">Read more client love</a></p>
+		<p><a class="text-link" href="<?php tjc_url( 'love' ); ?>">See the client love page</a></p>
 	</div>
 </section>
 

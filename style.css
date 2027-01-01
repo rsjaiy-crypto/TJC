@@ -184,6 +184,7 @@ html:not(.js) .hero__play { display: none; }
 .steps h3 { font-size: 30px; line-height: 1.1; margin-bottom: 6px; }
 
 .quotes { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 30px; }
+.quotes__head { display: flex; flex-direction: column; gap: 10px; padding-bottom: 30px; border-bottom: 1px solid var(--line); }
 .quotes__list { display: grid; gap: 40px; }
 .quote { display: flex; flex-direction: column; gap: 22px; }
 .quote blockquote { font-size: clamp(25px, 2.9vw, 42px); line-height: 1.25; }

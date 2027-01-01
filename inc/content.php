@@ -30,18 +30,8 @@ function tjc_needs() {
 	];
 }
 
-/** Client words, who said them. */
-function tjc_quotes() {
-	return [
-		[ 'Steph helped me navigate almost everything a traveller considers a nightmare, including a stolen passport in a foreign country where we didn’t speak the language. We needed an emergency visa and an emergency passport, sorted within 24 to 36 hours.', 'Ron S, West Virginia' ],
-		[ 'Steph gave me the feeling that I could truly enjoy my holiday because everything was taken care of. Even when things go awry, Steph made sure the experience was seamless.', 'Anca B, Vancouver' ],
-		[ 'You took the stress off me and saved me time. Your knowledge made the whole process feel effortless.', 'Vash N, Scotland' ],
-		[ 'How streamlined the planning and booking process can actually be. I was contacted every step of the way.', 'Sam S, London' ],
-	];
-}
-
 /**
- * The Client Love page. Clients' own words: shorten them, but don't reword them.
+ * The Client Love page and the homepage quotes. Clients' own words: shorten them, but don't reword them.
  * 'photo' is a name in inc/photos.php. Until the photo is there, only the words
  * show. Use a photo of the person who wrote the review, or of their trip.
  */
@@ -50,7 +40,7 @@ function tjc_love() {
 		[
 			'quote' => 'She genuinely took our preferences into account when making recommendations. She didn’t just book something generic. We’d happily use her again and wouldn’t hesitate to recommend her to anyone looking for a travel advisor who puts in the work.',
 			'name'  => 'Jermaine R',
-			'what'  => 'Hotel stay, October 2025',
+			'what'  => 'Puerto Rico, October 2025',
 			'photo' => 'love-jermaine',
 			'alt'   => 'Jermaine on the trip',
 			'focus' => '50% 50%',
