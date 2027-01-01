@@ -40,7 +40,7 @@ function tjc_love() {
 		[
 			'quote' => 'She genuinely took our preferences into account when making recommendations. She didn’t just book something generic. We’d happily use her again and wouldn’t hesitate to recommend her to anyone looking for a travel advisor who puts in the work.',
 			'name'  => 'Jermaine R',
-			'what'  => 'Puerto Rico, October 2025',
+			'what'  => 'Couples trip · Puerto Rico',
 			'photo' => 'love-jermaine',
 			'alt'   => 'Jermaine on the trip',
 			'focus' => '50% 50%',
@@ -48,15 +48,15 @@ function tjc_love() {
 		[
 			'quote' => 'Her processes are smooth, intuitive, and clearly structured, which made it effortless for our team and our guests to follow along and stay informed at every stage. We would gladly work with Steph again.',
 			'name'  => 'Jessica Togun, CIMA Events',
-			'what'  => 'Travel and logistics for events',
+			'what'  => 'Ongoing event travel and logistics',
 			'photo' => 'love-jessica',
 			'alt'   => 'Jessica at an event',
 			'focus' => '50% 50%',
 		],
 		[
 			'quote' => 'Thank you for being different. Your personality really allows you and your services to stand out compared to others I’ve come across in the past. I can’t wait to book my next travels with you again.',
-			'name'  => 'Sam S, producer and sound engineer, London',
-			'what'  => 'Business trip to Faro',
+			'name'  => 'Sam S, producer and sound engineer',
+			'what'  => 'Summer tour travel · Milan, Lake Como, Cyprus, Atlanta and Los Angeles',
 			'photo' => 'love-sam',
 			'alt'   => 'Sam on the trip',
 			'focus' => '50% 50%',
@@ -64,7 +64,7 @@ function tjc_love() {
 		[
 			'quote' => 'Better organisation, transport is always ready and waiting anywhere we land. Everything just flows better.',
 			'name'  => 'Big J Music', // Ask before naming the band he was touring with.
-			'what'  => 'Flights, hotels and transfers for a live band’s back-to-back shows in Italy and Spain',
+			'what'  => 'Summer tour travel for a live band, including five shows in four days',
 			'photo' => 'love-bigj',
 			'alt'   => 'Big J on tour',
 			'focus' => '50% 50%',
