@@ -30,7 +30,7 @@ $clips = tjc_clips();
 			<p class="lead">I’m Steph, a travel advisor and concierge from London, and a digital nomad. I plan trips, celebrations and corporate travel for clients all over the world, with perks you can’t get by booking direct.</p>
 			<div class="with-link">
 				<a class="btn" href="<?php tjc_url( 'trip' ); ?>">Plan my trip</a>
-				<a class="text-link" href="#perks">Book a hotel yourself</a>
+				<a class="text-link" href="<?php tjc_url( 'booking' ); ?>">Book a hotel yourself</a>
 			</div>
 		</div>
 	</div>
