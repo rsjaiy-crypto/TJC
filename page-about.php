@@ -147,9 +147,10 @@ get_header();
 
 <section class="sec on-sage">
 	<div class="quotes">
+		<?php $q = tjc_love()[0]; // Jermaine, the first review on Client Love. ?>
 		<figure class="quote">
-			<blockquote>“Steph gave me the feeling that I could truly enjoy my holiday because everything was taken care of. Even when things go awry, Steph made sure the experience was seamless. And besides all that, she was an absolute joy to be around.”</blockquote>
-			<figcaption>Anca B, Vancouver, Canada</figcaption>
+			<blockquote>“<?php echo esc_html( $q['quote'] ); ?>”</blockquote>
+			<figcaption><?php echo esc_html( $q['name'] ); ?><br><?php echo esc_html( $q['what'] ); ?></figcaption>
 		</figure>
 	</div>
 </section>
