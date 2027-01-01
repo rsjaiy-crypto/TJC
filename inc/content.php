@@ -57,11 +57,11 @@ function tjc_love() {
 		[
 			'quote' => 'Thank you for being different. Your personality really allows you and your services to stand out compared to others I’ve come across in the past. I can’t wait to book my next travels with you again.',
 			'name'  => 'Sam S, producer and sound engineer',
-			'what'  => 'Summer tour travel · Milan, Lake Como, Cyprus, Atlanta and Los Angeles',
+			'what'  => 'Summer tour travel · Portugal, Milan, Lake Como, Cyprus, Atlanta and Los Angeles',
 			'photo' => 'love-sam',
-			'alt'   => 'Wireless sound kit set up for an outdoor show, with hills behind',
+			'alt'   => 'Wireless sound kit set up for an outdoor show, with the Portuguese hills behind',
 			'focus' => '50% 50%',
-			'pair'  => [ 'love-sam-firepit', 'A fire pit with cushioned seats around it, on a terrace with palms', '50% 50%' ],
+			'pair'  => [ 'love-sam-firepit', 'A fire pit with cushioned seats around it, on a terrace with palms in Portugal', '50% 50%' ],
 		],
 		[
 			'quote' => 'Better organisation, transport is always ready and waiting anywhere we land. Everything just flows better.',
