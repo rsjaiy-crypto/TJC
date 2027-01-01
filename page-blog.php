@@ -28,7 +28,7 @@ else :
 		?>
 		<section class="band on-forest">
 			<div class="band__pic">
-				<?php has_post_thumbnail() ? the_post_thumbnail( 'large' ) : tjc_img( 'court', 'Steph sitting in a tented hotel courtyard', '60% 62%' ); ?>
+				<?php has_post_thumbnail() ? the_post_thumbnail( 'large' ) : tjc_img( 'lane', 'A path between terracotta walls and palm trees', '50% 40%' ); ?>
 			</div>
 			<div class="band__words">
 				<div class="stack">

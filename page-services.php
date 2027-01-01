@@ -128,7 +128,7 @@ get_header();
 
 <section class="band band--flip on-sage">
 	<div class="band__pic">
-		<?php tjc_img( 'court', 'Steph sitting in a tented hotel courtyard', '60% 62%' ); ?>
+		<?php tjc_img( 'fountain', 'A marble fountain in a tiled hotel courtyard', '50% 62%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">

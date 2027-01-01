@@ -9,8 +9,8 @@ defined( 'ABSPATH' ) || exit;
 
 get_header();
 $places = [
-	[ 'morocco', 'madrasa', 'Morocco', 'Riads, medinas and the desert', 'Steph in front of a carved and tiled doorway in Morocco', '50% 80%' ],
-	[ 'peru', 'peru', 'Peru', 'Lima, Cusco and Machu Picchu', 'Steph in a red woven poncho in Peru, next to a llama', '60% 80%' ],
+	[ 'morocco', 'arch', 'Morocco', 'Riads, medinas and the desert', 'A carved and tiled archway opening onto palm trees in Morocco', '45% 45%' ],
+	[ 'peru', 'machu-llama', 'Peru', 'Lima, Cusco and Machu Picchu', 'A llama resting above the ruins of Machu Picchu', '30% 75%' ],
 	[ 'bali', 'balipool', 'Bali', 'Slow days and island hopping', 'A white parasol and loungers by a pool in Bali', '50% 50%' ],
 	[ 'seville', 'gate', 'Seville', 'Southern Spain at its best', 'Steph leaning in a wrought iron gateway in Seville', '88% 50%' ],
 ];
@@ -129,7 +129,7 @@ $clips = tjc_clips();
 
 <section class="band on-ink">
 	<div class="band__pic">
-		<?php tjc_img( 'court', 'Steph in a cream shirt, sitting in a tented hotel courtyard', '60% 62%' ); ?>
+		<?php tjc_img( 'lounger', 'A striped sunlounger beside an olive tree and a terracotta wall', '50% 72%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">

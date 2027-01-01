@@ -17,7 +17,7 @@ get_header();
 
 <section class="band band--flip on-cream" id="morocco">
 	<div class="band__pic">
-		<?php tjc_img( 'ait-benhaddou', 'Steph in an orange headscarf with her Morocco partner, in front of earthen buildings', '50% 45%' ); ?>
+		<?php tjc_img( 'sahara', 'White desert camps below the dunes of the Sahara in Morocco', '50% 50%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
@@ -36,7 +36,7 @@ get_header();
 
 <section class="band on-ink" id="peru">
 	<div class="band__pic">
-		<?php tjc_img( 'maras', 'Steph and a local partner at the Maras salt pans in Peru', '60% 74%' ); ?>
+		<?php tjc_img( 'machu-llama', 'A llama resting above the ruins of Machu Picchu', '40% 65%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">
@@ -58,7 +58,7 @@ get_header();
 
 <section class="band band--flip on-sage" id="bali">
 	<div class="band__pic">
-		<?php tjc_img( 'cook', 'Steph laughing at a cooking class in Bali', '50% 6%' ); ?>
+		<?php tjc_img( 'bali-table', 'Balinese dishes on a wooden table in a tropical garden', '50% 80%' ); ?>
 	</div>
 	<div class="band__words">
 		<div class="stack">

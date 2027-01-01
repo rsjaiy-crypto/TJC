@@ -22,11 +22,11 @@ function tjc_clips() {
 function tjc_needs() {
 	return [
 		[ 'A trip', 'The Signature Itinerary', 'You’ve got your people. I’ll plan the trip. A day-by-day journey for couples, solo travellers or families, with hotels, transfers, guides and tables all arranged. Design fees start from £350 ($500).', 'Plan my trip', 'trip', 'jetty', 'A wooden jetty over turquoise water', '50% 60%' ],
-		[ 'A hotel', 'The Hotel Edit', 'Send me your dates, your budget and what matters to you. I’ll come back with a shortlist, book your favourite and request the extras. There’s no design fee.', 'Find me a hotel', 'hotel', 'lobby', 'Marble and velvet hotel lobby', '50% 70%' ],
+		[ 'A hotel', 'The Hotel Edit', 'Send me your dates, your budget and what matters to you. I’ll come back with a shortlist, book your favourite and request the extras. There’s no design fee.', 'Find me a hotel', 'hotel', 'chandeliers', 'A marble hotel lobby lined with crystal chandeliers', '50% 42%' ],
 		[ 'Flights', 'The Ticketing Desk', 'Flights, transfers and the logistics between them, found and booked for you.', 'Sort my flights', 'flights', 'lounge', 'A quiet airport lounge', '50% 60%' ],
 		[ 'A celebration', 'Private Groups and Celebrations', 'You bring the people. I’ll handle the rest. Milestone birthdays, hen weekends, weddings abroad and family reunions, from ten guests.', 'Tell me who’s coming', 'trip', 'birthday', 'Champagne being poured next to a birthday cake', '50% 40%' ],
 		[ 'Business travel', 'Corporate Travel and Events', 'Team retreats, offsites, client events and day-to-day travel, with one person who knows your team and picks up when plans change.', 'Tell me about your team', 'trip', 'car', 'A black chauffeur car on a city street', '50% 80%' ],
-		[ 'Ongoing help', 'The Enjoyment Club', 'A private membership for people with more going on than hours to run it. I look after your travel and the life around it.', 'See the membership', 'club', 'court', 'Steph sitting in a tented hotel courtyard', '60% 62%' ],
+		[ 'Ongoing help', 'The Enjoyment Club', 'A private membership for people with more going on than hours to run it. I look after your travel and the life around it.', 'See the membership', 'club', 'drapes', 'A tiled hotel courtyard seen through sheer curtains', '50% 70%' ],
 	];
 }
 
